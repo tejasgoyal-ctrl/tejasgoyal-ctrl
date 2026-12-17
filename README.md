@@ -1,6 +1,6 @@
 # Hi, I'm Tejas Goyal 👋
 
-B.Tech CSE student at JIIT (Batch of 2030), learning in public.
+B.Tech Mathematics and Computing student at JIIT (Batch of 2030), learning in public.
 
 **🎯 Open to Summer 2027 software internships**
 

@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Tejas Goyal 👋
 
-<!--
-**tejasgoyal-ctrl/tejasgoyal-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student at JIIT (Batch of 2030), learning in public.
 
-Here are some ideas to get you started:
+## About me
+- 🔭 Currently learning Data Structures & Algorithms in C++
+- 🌱 Also exploring Web Development and Python
+- 🎯 Goal: Summer 2027 software internship
+- 🎬 I also run YouTube channels on Hindu mythology animation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+- Languages: C, C++, Python
+- Tools: Git, GitHub, VS Code
+- Learning: HTML, CSS, JavaScript
+
+## Connect with me
+- GitHub: github.com/tejasgoyal-ctrl
